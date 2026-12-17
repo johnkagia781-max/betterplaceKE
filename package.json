@@ -1,0 +1,14 @@
+{
+  "name": "heha-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Heha website, prebuilt, served by a small Node.js server for cPanel Setup Node.js App",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {}
+}
